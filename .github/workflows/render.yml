@@ -26,7 +26,61 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack skill zip (so phones can upload one zip instead of folders)
+      - name: Unpack skill zip
         run: |
-          for z in *.zip; do [ -f "$z" ] || continue; rm -rf _b && unzip -oq "$z" -d _b
-            d=$(find _b -type d -name render -print -quit);
+          unzip -oq ./*.zip -d _b
+          cp -r _b/*/render render
+          cp -r _b/*/tools tools
+          rm -rf _b
+          ls
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-noto-core
+      - name: Install renderer
+        working-directory: render
+        run: npm install && npx playwright install --with-deps chromium
+
+      # ---------- PREPARE ----------
+      - name: Whisper alignment (optional)
+        if: inputs.stage == 'prepare' && inputs.use_whisper
+        run: pip install faster-whisper && python tools/whisper_align.py voice.mp3 transcript.txt words.json
+      - name: Estimate alignment
+        if: inputs.stage == 'prepare' && !inputs.use_whisper
+        run: |
+          if [ -f transcript.srt ]; then node tools/align.mjs transcript.txt voice.mp3 words.json --srt transcript.srt
+          else node tools/align.mjs transcript.txt voice.mp3 words.json; fi
+      - name: Build story (locked to the voice)
+        if: inputs.stage == 'prepare'
+        run: node tools/make_story.mjs words.json plan.json story.json --audio voice.mp3 --fps ${{ inputs.fps }}
+      - name: Sheets + draft animatic
+        if: inputs.stage == 'prepare'
+        run: |
+          node render/sheets.mjs story.json preview
+          node render/render.mjs story.json animatic.mp4 --preview --audio voice.mp3
+      - name: Commit sheets so they can be viewed on github.com
+        if: inputs.stage == 'prepare'
+        run: |
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          rm -f approval.json
+          git add -A words.json story.json preview approval.json 2>/dev/null || git add -A words.json story.json preview
+          git commit -m "prepare: sheets + story (awaiting approval)" || echo "nothing to commit"
+          git push
+      - uses: actions/upload-artifact@v4
+        if: inputs.stage == 'prepare'
+        with: { name: draft-animatic, path: animatic.mp4 }
+
+      # ---------- APPROVE ----------
+      - name: Approve (lock story + voice)
+        if: inputs.stage == 'approve'
+        run: |
+          node render/approve.mjs story.json voice.mp3
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add approval.json && git commit -m "approved by user" && git push
+
+      # ---------- FINAL ----------
+      - name: FINAL render (needs approval.json)
+        if: inputs.stage == 'final'
+        run: node render/render.mjs story.json video.mp4 --final --audio voice.mp3 --fps ${{ inputs.fps }}
+      - uses: actions/upload-artifact@v4
+        if: inputs.stage == 'final'
+        with: { name: video, path: video.mp4 }
