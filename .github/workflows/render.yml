@@ -1,0 +1,32 @@
+# Everything runs on GitHub's servers. Run from the repo's Actions tab ("Run workflow"):
+#   prepare : align voice -> story.json -> character/background/storyboard sheets (committed to preview/ so you can view them on github.com)
+#   approve : YOU click this after looking at the sheets. Locks story.json + voice (writes approval.json)
+#   final   : FULL QUALITY 1080x1920 render. Refuses to run unless approval.json matches story.json + voice.
+name: render-video
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        options: [prepare, approve, final]
+        default: prepare
+      use_whisper:
+        description: "prepare: exact word timing with Whisper (slower, more accurate)"
+        type: boolean
+        default: false
+      fps:
+        type: choice
+        options: ["30", "60"]
+        default: "30"
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack skill zip (so phones can upload one zip instead of folders)
+        run: |
+          for z in *.zip; do [ -f "$z" ] || continue; rm -rf _b && unzip -oq "$z" -d _b
+            d=$(find _b -type d -name render -print -quit);
