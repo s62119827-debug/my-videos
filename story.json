@@ -1,0 +1,1604 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "audio": "voice.mp3",
+ "total": 46.4,
+ "shots": [
+  {
+   "start": 0,
+   "dur": 1.367,
+   "size": "wide",
+   "caption": "1937, Japan had an",
+   "bg": {
+    "wall": "#0086A5",
+    "floor": "#F6CF50",
+    "sign": "1937",
+    "signBg": "#F0F0F0",
+    "signBorder": "#E59C00",
+    "preset": "office_day"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA"
+    },
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "1937,",
+     "s": 0,
+     "e": 0.297
+    },
+    {
+     "w": "Japan",
+     "s": 0.416,
+     "e": 0.883
+    },
+    {
+     "w": "had",
+     "s": 0.883,
+     "e": 1.13
+    },
+    {
+     "w": "an",
+     "s": 1.13,
+     "e": 1.351
+    }
+   ]
+  },
+  {
+   "start": 1.367,
+   "dur": 1.5,
+   "size": "wide",
+   "caption": "empire, China had",
+   "bg": {
+    "wall": "#0086A5",
+    "floor": "#F6CF50",
+    "sign": "1937",
+    "signBg": "#F0F0F0",
+    "signBorder": "#E59C00",
+    "preset": "office_day"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA"
+    },
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "empire,",
+     "s": 1.351,
+     "e": 2.039
+    },
+    {
+     "w": "China",
+     "s": 2.158,
+     "e": 2.625
+    },
+    {
+     "w": "had",
+     "s": 2.625,
+     "e": 2.871
+    }
+   ]
+  },
+  {
+   "start": 2.867,
+   "dur": 1.267,
+   "size": "wide",
+   "caption": "almost nothing",
+   "bg": {
+    "wall": "#0086A5",
+    "floor": "#F6CF50",
+    "sign": "1937",
+    "signBg": "#F0F0F0",
+    "signBorder": "#E59C00",
+    "preset": "office_day"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA"
+    },
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "almost",
+     "s": 2.871,
+     "e": 3.364
+    },
+    {
+     "w": "nothing.",
+     "s": 3.364,
+     "e": 3.908
+    }
+   ]
+  },
+  {
+   "start": 4.133,
+   "dur": 1.2,
+   "size": "medium",
+   "caption": "Eight years later",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "夜",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "sad",
+     "popAt": 0
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Eight",
+     "s": 4.129,
+     "e": 4.426
+    },
+    {
+     "w": "years",
+     "s": 4.426,
+     "e": 4.723
+    },
+    {
+     "w": "later,",
+     "s": 4.723,
+     "e": 5.216
+    }
+   ]
+  },
+  {
+   "start": 5.333,
+   "dur": 1.233,
+   "size": "close",
+   "caption": "they were on their",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "夜",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "sad"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "they",
+     "s": 5.335,
+     "e": 5.607
+    },
+    {
+     "w": "were",
+     "s": 5.607,
+     "e": 6.048
+    },
+    {
+     "w": "on",
+     "s": 6.048,
+     "e": 6.269
+    },
+    {
+     "w": "their",
+     "s": 6.269,
+     "e": 6.567
+    }
+   ]
+  },
+  {
+   "start": 6.567,
+   "dur": 0.533,
+   "size": "wide",
+   "caption": "knees",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "夜",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "sad"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "knees.",
+     "s": 6.567,
+     "e": 6.889
+    }
+   ]
+  },
+  {
+   "start": 7.1,
+   "dur": 1.5,
+   "size": "medium",
+   "caption": "Japan took Manchuria",
+   "bg": {
+    "wall": "#B01128",
+    "floor": "#A0A0A8",
+    "sign": "満州",
+    "signBg": "#1040D0",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "street"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    },
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "shock"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Japan",
+     "s": 7.11,
+     "e": 7.578
+    },
+    {
+     "w": "took",
+     "s": 7.578,
+     "e": 7.849
+    },
+    {
+     "w": "Manchuria",
+     "s": 7.849,
+     "e": 8.589
+    }
+   ]
+  },
+  {
+   "start": 8.6,
+   "dur": 0.733,
+   "size": "close",
+   "caption": "in 1931",
+   "bg": {
+    "wall": "#B01128",
+    "floor": "#A0A0A8",
+    "sign": "満州",
+    "signBg": "#1040D0",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "street"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    },
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "shock"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "in",
+     "s": 8.589,
+     "e": 8.809
+    },
+    {
+     "w": "1931.",
+     "s": 8.809,
+     "e": 9.107
+    }
+   ]
+  },
+  {
+   "start": 9.333,
+   "dur": 1.433,
+   "size": "wide",
+   "caption": "One bridge sparked",
+   "bg": {
+    "wall": "#80B0E0",
+    "floor": "#F6CF50",
+    "sign": "盧溝橋",
+    "signBg": "#C01030",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "shopping_st"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry"
+    },
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "angry",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "One",
+     "s": 9.328,
+     "e": 9.744
+    },
+    {
+     "w": "bridge",
+     "s": 9.744,
+     "e": 10.237
+    },
+    {
+     "w": "sparked",
+     "s": 10.237,
+     "e": 10.755
+    }
+   ]
+  },
+  {
+   "start": 10.767,
+   "dur": 0.933,
+   "size": "wide",
+   "caption": "total war",
+   "bg": {
+    "wall": "#80B0E0",
+    "floor": "#F6CF50",
+    "sign": "盧溝橋",
+    "signBg": "#C01030",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "shopping_st"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry"
+    },
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "angry",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "total",
+     "s": 10.755,
+     "e": 11.222
+    },
+    {
+     "w": "war.",
+     "s": 11.222,
+     "e": 11.494
+    }
+   ]
+  },
+  {
+   "start": 11.7,
+   "dur": 1.2,
+   "size": "close",
+   "caption": "Shanghai burned",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "上海",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "shock"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Shanghai",
+     "s": 11.715,
+     "e": 12.258
+    },
+    {
+     "w": "burned,",
+     "s": 12.258,
+     "e": 12.777
+    }
+   ]
+  },
+  {
+   "start": 12.9,
+   "dur": 0.933,
+   "size": "close",
+   "caption": "Nanjing fell",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "上海",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "shock",
+     "popAt": 0
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Nanjing",
+     "s": 12.895,
+     "e": 13.414
+    },
+    {
+     "w": "fell,",
+     "s": 13.414,
+     "e": 13.711
+    }
+   ]
+  },
+  {
+   "start": 13.833,
+   "dur": 1.3,
+   "size": "close",
+   "caption": "200,000 killed in six",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "上海",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "shock"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "200,000",
+     "s": 13.83,
+     "e": 14.178
+    },
+    {
+     "w": "killed",
+     "s": 14.178,
+     "e": 14.671
+    },
+    {
+     "w": "in",
+     "s": 14.671,
+     "e": 14.892
+    },
+    {
+     "w": "six",
+     "s": 14.892,
+     "e": 15.138
+    }
+   ]
+  },
+  {
+   "start": 15.133,
+   "dur": 0.533,
+   "size": "close",
+   "caption": "weeks",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "上海",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "shock"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "weeks.",
+     "s": 15.138,
+     "e": 15.461
+    }
+   ]
+  },
+  {
+   "start": 15.667,
+   "dur": 1.733,
+   "size": "wide",
+   "caption": "The world looked away",
+   "bg": {
+    "wall": "#90B0D0",
+    "floor": "#F6CF50",
+    "sign": "世界",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0086A5",
+    "preset": "breakroom"
+   },
+   "chars": [
+    {
+     "jacket": "#5030C0",
+     "tie": "#F5C400"
+    },
+    {
+     "jacket": "#E8B000",
+     "tie": "#0A84F5"
+    },
+    {
+     "jacket": "#F57010",
+     "tie": "#F0F0F0"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "The",
+     "s": 15.682,
+     "e": 15.928
+    },
+    {
+     "w": "world",
+     "s": 15.928,
+     "e": 16.226
+    },
+    {
+     "w": "looked",
+     "s": 16.226,
+     "e": 16.718
+    },
+    {
+     "w": "away.",
+     "s": 16.718,
+     "e": 17.185
+    }
+   ]
+  },
+  {
+   "start": 17.4,
+   "dur": 1.467,
+   "size": "medium",
+   "caption": "China traded cities",
+   "bg": {
+    "wall": "#D09010",
+    "floor": "#1040D0",
+    "sign": "時間",
+    "signBg": "#F0F0F0",
+    "signBorder": "#C01030",
+    "preset": "office_blue"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "neutral"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "China",
+     "s": 17.406,
+     "e": 17.874
+    },
+    {
+     "w": "traded",
+     "s": 17.874,
+     "e": 18.366
+    },
+    {
+     "w": "cities",
+     "s": 18.366,
+     "e": 18.859
+    }
+   ]
+  },
+  {
+   "start": 18.867,
+   "dur": 0.933,
+   "size": "medium",
+   "caption": "for time",
+   "bg": {
+    "wall": "#D09010",
+    "floor": "#1040D0",
+    "sign": "時間",
+    "signBg": "#F0F0F0",
+    "signBorder": "#C01030",
+    "preset": "office_blue"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "neutral"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "for",
+     "s": 18.859,
+     "e": 19.105
+    },
+    {
+     "w": "time.",
+     "s": 19.105,
+     "e": 19.573
+    }
+   ]
+  },
+  {
+   "start": 19.8,
+   "dur": 1.433,
+   "size": "close",
+   "caption": "Retreat to Chongqing",
+   "bg": {
+    "wall": "#80C0E0",
+    "floor": "#90D060",
+    "sign": "重慶",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0A6030",
+    "preset": "park"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Retreat",
+     "s": 19.793,
+     "e": 20.312
+    },
+    {
+     "w": "to",
+     "s": 20.312,
+     "e": 20.533
+    },
+    {
+     "w": "Chongqing,",
+     "s": 20.533,
+     "e": 21.127
+    }
+   ]
+  },
+  {
+   "start": 21.233,
+   "dur": 0.967,
+   "size": "wide",
+   "caption": "burn the roads",
+   "bg": {
+    "wall": "#80C0E0",
+    "floor": "#90D060",
+    "sign": "重慶",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0A6030",
+    "preset": "park"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "burn",
+     "s": 21.246,
+     "e": 21.518
+    },
+    {
+     "w": "the",
+     "s": 21.518,
+     "e": 21.764
+    },
+    {
+     "w": "roads,",
+     "s": 21.764,
+     "e": 22.087
+    }
+   ]
+  },
+  {
+   "start": 22.2,
+   "dur": 1.167,
+   "size": "medium",
+   "caption": "break the dikes",
+   "bg": {
+    "wall": "#80C0E0",
+    "floor": "#90D060",
+    "sign": "重慶",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0A6030",
+    "preset": "park"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "break",
+     "s": 22.206,
+     "e": 22.503
+    },
+    {
+     "w": "the",
+     "s": 22.503,
+     "e": 22.75
+    },
+    {
+     "w": "dikes,",
+     "s": 22.75,
+     "e": 23.242
+    }
+   ]
+  },
+  {
+   "start": 23.367,
+   "dur": 1.433,
+   "size": "close",
+   "caption": "never surrender",
+   "bg": {
+    "wall": "#80C0E0",
+    "floor": "#90D060",
+    "sign": "重慶",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0A6030",
+    "preset": "park"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry",
+     "popAt": 0
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "never",
+     "s": 23.361,
+     "e": 23.829
+    },
+    {
+     "w": "surrender.",
+     "s": 23.829,
+     "e": 24.593
+    }
+   ]
+  },
+  {
+   "start": 24.8,
+   "dur": 1.433,
+   "size": "medium",
+   "caption": "Japan took the coast",
+   "bg": {
+    "wall": "#40A040",
+    "floor": "#F0F0F0",
+    "sign": "海岸",
+    "signBg": "#0A6030",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "print_room"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Japan",
+     "s": 24.814,
+     "e": 25.281
+    },
+    {
+     "w": "took",
+     "s": 25.281,
+     "e": 25.553
+    },
+    {
+     "w": "the",
+     "s": 25.553,
+     "e": 25.799
+    },
+    {
+     "w": "coast,",
+     "s": 25.799,
+     "e": 26.122
+    }
+   ]
+  },
+  {
+   "start": 26.233,
+   "dur": 1.8,
+   "size": "medium",
+   "caption": "China kept the mountains",
+   "bg": {
+    "wall": "#40A040",
+    "floor": "#F0F0F0",
+    "sign": "海岸",
+    "signBg": "#0A6030",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "print_room"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "smug",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "China",
+     "s": 26.241,
+     "e": 26.708
+    },
+    {
+     "w": "kept",
+     "s": 26.708,
+     "e": 26.98
+    },
+    {
+     "w": "the",
+     "s": 26.98,
+     "e": 27.227
+    },
+    {
+     "w": "mountains.",
+     "s": 27.227,
+     "e": 27.821
+    }
+   ]
+  },
+  {
+   "start": 28.033,
+   "dur": 1.333,
+   "size": "wide",
+   "caption": "Then Pearl Harbor",
+   "bg": {
+    "wall": "#301030",
+    "floor": "#101070",
+    "sign": "真珠湾",
+    "signBg": "#101070",
+    "signInk": "#FF1493",
+    "signBorder": "#00B8D0",
+    "preset": "arcade"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    },
+    {
+     "jacket": "#F57010",
+     "tie": "#F0F0F0",
+     "preset": "friend",
+     "badge": "USA",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Then",
+     "s": 28.042,
+     "e": 28.314
+    },
+    {
+     "w": "Pearl",
+     "s": 28.314,
+     "e": 28.611
+    },
+    {
+     "w": "Harbor.",
+     "s": 28.611,
+     "e": 29.13
+    }
+   ]
+  },
+  {
+   "start": 29.367,
+   "dur": 0.633,
+   "size": "wide",
+   "caption": "In 1944",
+   "bg": {
+    "wall": "#301030",
+    "floor": "#101070",
+    "sign": "真珠湾",
+    "signBg": "#101070",
+    "signInk": "#FF1493",
+    "signBorder": "#00B8D0",
+    "preset": "arcade"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    },
+    {
+     "jacket": "#F57010",
+     "tie": "#F0F0F0",
+     "preset": "friend",
+     "badge": "USA",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "In",
+     "s": 29.35,
+     "e": 29.571
+    },
+    {
+     "w": "1944,",
+     "s": 29.571,
+     "e": 29.869
+    }
+   ]
+  },
+  {
+   "start": 30,
+   "dur": 1.8,
+   "size": "wide",
+   "caption": "Japan reached Chongqing",
+   "bg": {
+    "wall": "#301030",
+    "floor": "#101070",
+    "sign": "真珠湾",
+    "signBg": "#101070",
+    "signInk": "#FF1493",
+    "signBorder": "#00B8D0",
+    "preset": "arcade"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    },
+    {
+     "jacket": "#F57010",
+     "tie": "#F0F0F0",
+     "preset": "friend",
+     "badge": "USA",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Japan",
+     "s": 29.988,
+     "e": 30.455
+    },
+    {
+     "w": "reached",
+     "s": 30.455,
+     "e": 30.973
+    },
+    {
+     "w": "Chongqing.",
+     "s": 30.973,
+     "e": 31.568
+    }
+   ]
+  },
+  {
+   "start": 31.8,
+   "dur": 1.2,
+   "size": "close",
+   "caption": "The city held",
+   "bg": {
+    "wall": "#80C0E0",
+    "floor": "#90D060",
+    "sign": "重慶",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0A6030",
+    "preset": "park"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "smile",
+     "popAt": 0
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "The",
+     "s": 31.789,
+     "e": 32.035
+    },
+    {
+     "w": "city",
+     "s": 32.035,
+     "e": 32.477
+    },
+    {
+     "w": "held.",
+     "s": 32.477,
+     "e": 32.774
+    }
+   ]
+  },
+  {
+   "start": 33,
+   "dur": 0.667,
+   "size": "close",
+   "caption": "And then",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "1945",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "And",
+     "s": 32.995,
+     "e": 33.241
+    },
+    {
+     "w": "then,",
+     "s": 33.241,
+     "e": 33.538
+    }
+   ]
+  },
+  {
+   "start": 33.667,
+   "dur": 0.9,
+   "size": "close",
+   "caption": "August 1945",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "1945",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "August",
+     "s": 33.657,
+     "e": 34.15
+    },
+    {
+     "w": "1945,",
+     "s": 34.15,
+     "e": 34.447
+    }
+   ]
+  },
+  {
+   "start": 34.567,
+   "dur": 0.7,
+   "size": "close",
+   "caption": "two bombs",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "1945",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "two",
+     "s": 34.566,
+     "e": 34.813
+    },
+    {
+     "w": "bombs,",
+     "s": 34.813,
+     "e": 35.136
+    }
+   ]
+  },
+  {
+   "start": 35.267,
+   "dur": 1.633,
+   "size": "close",
+   "caption": "a Soviet invasion",
+   "bg": {
+    "wall": "#101030",
+    "floor": "#301050",
+    "sign": "1945",
+    "signBg": "#101030",
+    "signInk": "#F0B010",
+    "signBorder": "#F0B010",
+    "preset": "night_street"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "shock",
+     "preset": "boss"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "a",
+     "s": 35.254,
+     "e": 35.45
+    },
+    {
+     "w": "Soviet",
+     "s": 35.45,
+     "e": 35.943
+    },
+    {
+     "w": "invasion.",
+     "s": 35.943,
+     "e": 36.682
+    }
+   ]
+  },
+  {
+   "start": 36.9,
+   "dur": 1.667,
+   "size": "wide",
+   "caption": "Japan surrendered",
+   "bg": {
+    "wall": "#0086A5",
+    "floor": "#F6CF50",
+    "sign": "降伏",
+    "signBg": "#F0F0F0",
+    "signBorder": "#E59C00",
+    "preset": "office_day"
+   },
+   "chars": [
+    {
+     "jacket": "#590C03",
+     "tie": "#F5C400",
+     "hair": "grey",
+     "badge": "JAPAN",
+     "expr": "sad",
+     "preset": "boss",
+     "popAt": 0.003
+    },
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "neutral"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Japan",
+     "s": 36.903,
+     "e": 37.37
+    },
+    {
+     "w": "surrendered.",
+     "s": 37.37,
+     "e": 38.355
+    }
+   ]
+  },
+  {
+   "start": 38.567,
+   "dur": 1.333,
+   "size": "medium",
+   "caption": "China survived",
+   "bg": {
+    "wall": "#D09010",
+    "floor": "#1040D0",
+    "sign": "生",
+    "signBg": "#F0F0F0",
+    "signBorder": "#C01030",
+    "preset": "office_blue"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "sad"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "China",
+     "s": 38.576,
+     "e": 39.043
+    },
+    {
+     "w": "survived,",
+     "s": 39.043,
+     "e": 39.782
+    }
+   ]
+  },
+  {
+   "start": 39.9,
+   "dur": 1.433,
+   "size": "close",
+   "caption": "15 million gone",
+   "bg": {
+    "wall": "#D09010",
+    "floor": "#1040D0",
+    "sign": "生",
+    "signBg": "#F0F0F0",
+    "signBorder": "#C01030",
+    "preset": "office_blue"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "sad"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "15",
+     "s": 39.901,
+     "e": 40.122
+    },
+    {
+     "w": "million",
+     "s": 40.122,
+     "e": 40.64
+    },
+    {
+     "w": "gone.",
+     "s": 40.64,
+     "e": 41.108
+    }
+   ]
+  },
+  {
+   "start": 41.333,
+   "dur": 1.667,
+   "size": "medium",
+   "caption": "Victory was hollow",
+   "bg": {
+    "wall": "#90B0D0",
+    "floor": "#F6CF50",
+    "sign": "空",
+    "signBg": "#F0F0F0",
+    "signBorder": "#0086A5",
+    "preset": "breakroom"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "dizzy"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Victory",
+     "s": 41.328,
+     "e": 42.017
+    },
+    {
+     "w": "was",
+     "s": 42.017,
+     "e": 42.263
+    },
+    {
+     "w": "hollow.",
+     "s": 42.263,
+     "e": 42.781
+    }
+   ]
+  },
+  {
+   "start": 43,
+   "dur": 1.667,
+   "size": "wide",
+   "caption": "Civil war returned",
+   "bg": {
+    "wall": "#B01128",
+    "floor": "#A0A0A8",
+    "sign": "内戦",
+    "signBg": "#1040D0",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "street"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "angry"
+    },
+    {
+     "jacket": "#006030",
+     "tie": "#F5C400",
+     "glasses": true,
+     "preset": "coworker",
+     "badge": "CIVIL",
+     "expr": "angry"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "Civil",
+     "s": 43.002,
+     "e": 43.469
+    },
+    {
+     "w": "war",
+     "s": 43.469,
+     "e": 43.716
+    },
+    {
+     "w": "returned.",
+     "s": 43.716,
+     "e": 44.455
+    }
+   ]
+  },
+  {
+   "start": 44.667,
+   "dur": 1.733,
+   "size": "medium",
+   "caption": "The map changed again",
+   "bg": {
+    "wall": "#80B0E0",
+    "floor": "#F6CF50",
+    "sign": "地図",
+    "signBg": "#C01030",
+    "signInk": "#F0F0F0",
+    "signBorder": "#F0F0F0",
+    "preset": "shopping_st"
+   },
+   "chars": [
+    {
+     "jacket": "#0A84F5",
+     "tie": "#C01030",
+     "preset": "protagonist",
+     "badge": "CHINA",
+     "expr": "neutral"
+    }
+   ],
+   "speaker": -1,
+   "words": [
+    {
+     "w": "The",
+     "s": 44.676,
+     "e": 44.922
+    },
+    {
+     "w": "map",
+     "s": 44.922,
+     "e": 45.168
+    },
+    {
+     "w": "changed",
+     "s": 45.168,
+     "e": 45.686
+    },
+    {
+     "w": "again.",
+     "s": 45.686,
+     "e": 46.179
+    }
+   ]
+  }
+ ]
+}
